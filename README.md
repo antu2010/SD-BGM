@@ -19,6 +19,10 @@ Audio goes through [WiiU-AudioBridge](https://github.com/antu2010/WiiU-AudioBrid
 3. Put your music on the SD card and turn the plugin on. Every option, folder and shortcut is explained in
    [HELP.md](sd-bgm/HELP.md). The plugin menu opens with **L + D-Pad Down + Minus**.
 
+
+##AI Use
+AI was heavily used to write this plugin's code, the main idea, design and UI/UX were made by me
+
 ## Build
 
 You need devkitPro (devkitPPC, wut), WUMS, WUPS 0.8 or newer and libnotifications.
