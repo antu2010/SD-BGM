@@ -1,0 +1,3 @@
+[submodule "audiobridge"]
+	path = audiobridge
+	url = https://github.com/antu2010/WiiU-AudioBridge.git

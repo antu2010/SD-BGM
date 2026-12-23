@@ -1,0 +1,21 @@
+# Generated Wii U outputs
+**/build/
+**/*.o
+**/*.elf
+**/*.wps
+**/*.wms
+**/*.a
+**/*.map
+*.rpx
+*.wuhb
+/dist/
+.DS_Store
+.vscode/
+*.swp
+*:Zone.Identifier
+
+# Local tooling output
+tools/*.log
+
+# Build logs and release files
+*.log
