@@ -20,7 +20,7 @@ Audio goes through [WiiU-AudioBridge](https://github.com/antu2010/WiiU-AudioBrid
    [HELP.md](sd-bgm/HELP.md). The plugin menu opens with **L + D-Pad Down + Minus**.
 
 
-##AI Use
+## AI Use
 AI was heavily used to write this plugin's code, the main idea, design and UI/UX were made by me
 
 ## Build
